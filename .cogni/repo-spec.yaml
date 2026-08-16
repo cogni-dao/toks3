@@ -24,6 +24,7 @@ governance:
   token_contract: "0xe15634981c3437Aa78c286A58802981EFabe12C8"
   chain_id: "8453"
   base_url: "https://proposal.cognidao.org"
+  emissions_holder: "0x0a168A1eca4A380A794782675966524752237e67"
 
 knowledge:
   database: "knowledge_toks3"
@@ -52,7 +53,8 @@ payments:
 
 # Token distributions — activate after verifying DAO-controlled minted inventory.
 distributions:
-  status: pending_activation
+  status: active
+  claim_contract_pattern: uniswap.merkle-distributor.v1
 
 # Born-reviewable default gates. When this node is minted as a single-node fork
 # (node-at-root, no `nodes:` registry) the operator's review path runs these gates
